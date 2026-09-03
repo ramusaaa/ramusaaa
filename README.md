@@ -18,7 +18,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=ramusaaa&icon=2&color=2)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ramusa) 
-  [![Sponsor](https://img.shields.io/badge/Sponsor-%23EA4AAA.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ramusaaa)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
