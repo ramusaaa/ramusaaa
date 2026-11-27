@@ -1,10 +1,10 @@
-![A green-cloaked traveler and a floating wisp stand on a stone bridge between a programmer’s workshop and a glowing portal.](https://github.com/user-attachments/assets/4b4541b9-f75a-42d4-ae0a-6eb306ae7e4e)
+<p align="center"><a href="#the-workshop"><img src="./assets/workshop.svg" width="33%" alt="Enter the workshop, where smoke rises from the chimney"></a><a href="#the-ai-lab"><img src="./assets/wisp.svg" width="33%" alt="Follow the floating wisp to the AI lab"></a><a href="#nevract"><img src="./assets/portal.svg" width="33%" alt="Step through the swirling emerald portal to Nevract"></a></p>
 
 # Musa · @ramusaaa
 
 I write Go backends, run a Minecraft MMORPG called **Nevract**, and keep a couple of language models on my Mac. My favorite part of debugging is the moment a weird failure tells me something I didn’t know about my own code.
 
-**Choose a path**　[⚒ Enter the workshop](#the-workshop) · [✦ Follow the wisp](#the-ai-lab) · [⬡ Step through the portal](#nevract)
+**Click a location on the map**　[⚒ Enter the workshop](#the-workshop) · [✦ Follow the wisp](#the-ai-lab) · [⬡ Step through the portal](#nevract)
 
 ## The workshop
 
@@ -37,6 +37,34 @@ I run **Qwen3 4B and 8B locally with Ollama**. I’m sketching out a team of cod
 ## Nevract
 
 On the other side of the portal is **Pillars**, the MMORPG world I’m building for Nevract. The network also has Skyblock and minigames. Paper and Velocity handle the server side, and players can join from Java or Bedrock. [Enter Nevract](https://nevract.com)
+
+<details>
+<summary>Play a side quest · The gate at Draconis</summary>
+
+The emerald gate hums under your hand. Three runes light up. An inscription reads, *“Name the place where the traveler last saved.”* Which rune do you press?
+
+<details>
+<summary>⚒ The forge</summary>
+
+The rune glows amber. The smith shakes his head. “You built the save point here. Where did you leave it?” [Inspect the workbench](#the-workshop), then try another rune.
+
+</details>
+
+<details>
+<summary>✦ The stone bridge</summary>
+
+The gate swings open. Your wisp slips through first and comes back carrying a **Draconis waystone**. You pocket it. Quest complete.
+
+</details>
+
+<details>
+<summary>⬡ The emerald gate</summary>
+
+The carving under your fingers reads *destination*. Behind you the wisp is hovering over the river. The other two runes are still lit.
+
+</details>
+
+</details>
 
 <details>
 <summary>Talk to the world builder · what would you add next?</summary>
